@@ -1,0 +1,22 @@
+{
+  "name": "x402-kr-kimp-api",
+  "version": "1.0.0",
+  "description": "No-KYC x402 Paid API for Real-Time Korea Crypto Kimchi Premium & Upbit/Bithumb Spread (Base & Solana USDC)",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "@x402/core": "^2.33.0",
+    "@x402/evm": "^2.33.0",
+    "@x402/express": "^2.33.0",
+    "@x402/svm": "^2.33.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.22.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
